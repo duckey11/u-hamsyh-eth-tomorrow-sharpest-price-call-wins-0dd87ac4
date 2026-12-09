@@ -11,7 +11,7 @@ import os
 
 ENTRY = (
     "ETH fades to $1,400 tomorrow as the rebound off the $1,328 low "
-    "stalls under $1,466 resistance after a 32% slide in 30 days, "
+    "dies under $1,466 resistance after a 32% slide in 30 days, "
     "sellers reloading into thin books. Invalidated if ETH trades "
     "above $1,470."
 )
